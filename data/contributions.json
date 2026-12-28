@@ -2,7 +2,7 @@
   "weeks": 53,
   "days_per_week": 7,
   "start_date": "2025-12-28",
-  "end_date": "2026-12-27",
+  "end_date": "2026-12-28",
   "levels": [
     0,
     0,
@@ -368,7 +368,8 @@
     0,
     0,
     0,
-    0
+    0,
+    1
   ],
   "raw_counts": [
     0,
@@ -735,9 +736,10 @@
     0,
     0,
     0,
-    0
+    0,
+    3
   ],
-  "total_contributions": 1593,
-  "current_streak": 0,
+  "total_contributions": 1596,
+  "current_streak": 1,
   "longest_streak": 20
 }

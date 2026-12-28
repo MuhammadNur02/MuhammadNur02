@@ -2,15 +2,15 @@
   "languages": [
     {
       "name": "TypeScript",
-      "pct": 63.9
+      "pct": 66.2
     },
     {
       "name": "PLpgSQL",
-      "pct": 29.3
+      "pct": 27.8
     },
     {
       "name": "JavaScript",
-      "pct": 5.5
+      "pct": 4.8
     },
     {
       "name": "CSS",
@@ -18,7 +18,7 @@
     },
     {
       "name": "Python",
-      "pct": 0.3
+      "pct": 0.2
     },
     {
       "name": "Lainnya",
